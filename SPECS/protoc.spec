@@ -4,7 +4,7 @@
 %global __strip /bin/true
 
 Name:           protoc
-Version:        37.0
+Version:        37.1
 Release:        1%{?dist}
 Summary:        Protocol Buffers - Google's data interchange format
 License:        Apache-2.0
@@ -36,6 +36,9 @@ rm -rf %{buildroot}
 /usr/bin/%{name}
 
 %changelog
+* Sat Dec 19 2026 Jamie Curnow <jc@jc21.com> - 37.1-1
+- v37.1
+
 * Thu Dec 10 2026 Jamie Curnow <jc@jc21.com> - 37.0-1
 - v37.0
 
